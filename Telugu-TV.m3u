@@ -1,6 +1,5 @@
 #EXTM3U
-# Playlist assembled from IPTV-org India streams + Telugu-language feed metadata.
-# Candidate streams only: playback has not been independently validated in this environment.
+# Generated 2026-12-25 from IPTV-org public channel, feed and India stream data. Candidates are not guaranteed live or authorized.
 #EXTINF:-1 tvg-id="ETVComedy.in@HD" tvg-name="ETV Comedy" group-title="Comedy",ETV Comedy (1080p)
 https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
 #EXTINF:-1 tvg-id="AasthaTelugu.in@SD" tvg-name="Aastha Telugu" group-title="Devotional",Aastha Telugu (720p)
@@ -60,7 +59,7 @@ https://cdn.pishow.tv/ott/live/963/master.m3u8
 https://fta.ektv.in/live/678/master.m3u8
 #EXTINF:-1 tvg-id="MetroTV.in@SD" tvg-name="Metro TV" group-title="General",Metro TV (1080p)
 https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
-#EXTINF:-1 tvg-id="SunGemini.in@SD" tvg-name="Sun Gemini (Gemini TV)" group-title="General",Sun Gemini (Gemini TV) (576p)
+#EXTINF:-1 tvg-id="SunGemini.in@SD" tvg-name="Sun Gemini" group-title="General",Sun Gemini (576p)
 http://ptuf.ridsys.in/riptv/live/GEMINI_TV/index.m3u8
 #EXTINF:-1 tvg-id="EpicKids.in@Digital" tvg-name="Epic Kids" group-title="Kids",Epic Kids (1080p)
 https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
