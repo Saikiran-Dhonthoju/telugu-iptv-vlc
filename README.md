@@ -1,35 +1,49 @@
 # Telugu IPTV for VLC
 
-A categorized M3U playlist for Telugu-language India channels. It combines channel/feed metadata with publicly listed stream candidates from IPTV-org's India playlist.
+A VLC-compatible M3U playlist of Telugu channels with publicly listed stream candidates from IPTV-org's India stream list.
 
 ## Open in VLC
 
-1. Open VLC.
-2. Select **Media → Open Network Stream** (or press Ctrl+N).
-3. Paste this URL and select **Play**:
+1. Open VLC on Windows.
+2. Press **Ctrl+N** (Media → Open Network Stream).
+3. Paste:
 
    https://raw.githubusercontent.com/Saikiran-Dhonthoju/telugu-iptv-vlc/main/Telugu-TV.m3u
 
-## Project files
+4. Select **Play**.
 
-- `Telugu-TV.m3u` — main VLC playlist, one preferred candidate per channel.
-- `Telugu_IPTV_VLC_Project.zip` — complete original project package.
-- `channel_catalog_snapshot.csv` — discovered Telugu-language India channel IDs and candidate status.
-- `channels_without_candidate_stream.csv` — channels without a matching stream candidate.
-- `build_telugu_iptv.py` — refreshes source data and rebuilds the playlist/catalogue.
-- `verify_streams.py` — checks whether URLs return an HLS manifest.
-- `update_and_check.bat` — Windows helper to rebuild and test the main playlist.
+## What this playlist currently contains
 
-## Important verification note
+- 63 channel entries.
+- Grouped by category, including News, Entertainment, Movies, Music, Devotional, Comedy, Kids, Sports and more.
+- One preferred candidate URL per channel where a matching entry exists in IPTV-org's India stream list.
 
-The playlist contains candidate links sourced from IPTV-org public/community data. They have not been independently playback-tested by this project. An HLS response does not guarantee playback in VLC or prove that a stream is authorized for every viewer or region. Use only streams you are legally entitled to access. No paywall, DRM, account authentication or subscription restriction is bypassed.
+This is a snapshot playlist. It is not a full list of every Telugu channel, and it does not automatically find or create stream URLs for channels missing from the source playlist.
 
-## Source snapshot
+## Requested channels currently missing
 
-The project discovery snapshot identified 138 Telugu-language India channel IDs, 63 with candidate streams and 75 without a matching candidate in the IPTV-org India playlist. These are source-discovery counts, not guarantees of live availability.
+- **Gemini TV:** represented by **Sun Gemini** in the current playlist. IPTV-org's India stream list has one Sun Gemini candidate; it is not independently playback-tested.
+- **Gemini Music:** the old channel record is marked closed and replaced by Sun Gemini Music. No matching stream entry was found in IPTV-org's India stream list.
+- **Gemini Comedy:** the old channel record is marked closed and replaced by Sun Gemini Comedy. No matching stream entry was found in IPTV-org's India stream list.
+- **Maa Music / Star Maa Music:** the channel catalogue recognises Star Maa Music (also called Maa Music), but no matching stream entry was found in IPTV-org's India stream list.
 
-## Sources
+The current repository therefore does **not yet** include working VLC stream URLs for Gemini Music, Gemini Comedy or Maa Music / Star Maa Music. A channel's presence in a catalogue does not mean a usable free stream is available.
 
-- https://github.com/iptv-org/iptv/blob/master/streams/in.m3u
-- https://github.com/iptv-org/database/tree/master/data
-- https://github.com/iptv-org/iptv
+## Verification and limitations
+
+Stream URLs are community-listed candidates. They may be offline, geo-restricted, require headers, expire, or fail in VLC. An HTTP/HLS response alone does not prove playback or rights-holder authorisation. Use only streams you are legally entitled to access. This project does not bypass subscriptions, DRM, account authentication or other access controls.
+
+The official Sun Network channel pages list Sun Gemini Music and Sun Gemini Comedy, and Sun NXT advertises live TV through its app. Those are official viewing options, not public raw M3U URLs for VLC.
+
+## Source data
+
+- IPTV-org India stream list: https://github.com/iptv-org/iptv/blob/master/streams/in.m3u
+- IPTV-org channel catalogue: https://github.com/iptv-org/database/blob/master/data/channels.csv
+- IPTV-org feed metadata: https://github.com/iptv-org/database/blob/master/data/feeds.csv
+- Sun Network: https://www.sunnetwork.in/
+- Sun NXT: https://www.sunnxt.com/
+
+## Repository contents
+
+- Telugu-TV.m3u — the hosted VLC playlist.
+- README.md — this project description and current limitations.
