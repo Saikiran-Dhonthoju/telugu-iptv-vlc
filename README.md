@@ -2,6 +2,17 @@
 
 A VLC-compatible M3U playlist of Telugu channels with publicly listed stream candidates from IPTV-org's India stream list.
 
+## Upstream IPTV-org playlists
+
+The source project and global reference playlist are included here for traceability:
+
+- Global all-channel playlist: https://iptv-org.github.io/iptv/index.m3u
+- Telugu-language playlist: https://iptv-org.github.io/iptv/languages/tel.m3u
+- India country playlist: https://iptv-org.github.io/iptv/countries/in.m3u
+- This project's Telugu-focused playlist: https://raw.githubusercontent.com/Saikiran-Dhonthoju/telugu-iptv-vlc/main/Telugu-TV.m3u
+
+The global `index.m3u` is a source/reference playlist containing channels across countries and languages; it is not itself a Telugu-only channel stream. The Telugu-language playlist is the direct upstream language-filtered reference. This project further narrows its own generated playlist to Telugu-language India feeds with matching candidate streams in IPTV-org's India stream list.
+
 ## Open in VLC
 
 1. Open VLC on Windows.
